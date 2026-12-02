@@ -1,0 +1,26 @@
+# Пример конфигурации «Мой микрофон».
+# Скрипт сам создаёт config.yaml при первом запуске — этот файл лишь образец.
+
+hotkeys:
+  record: f9          # начать / закончить запись
+  retry: f7           # повторить распознавание аудио
+  recovery: f8        # повторная вставка последней фразы
+  send: f8            # вставить и отправить текстом (Enter)
+
+transcription:
+  mode: api           # api | local
+  api_url: http://localhost:8002/transcribe
+  language: ru        # язык распознавания (ru, en, auto...)
+  model: medium       # small | medium | large-v3
+
+recording:
+  max_seconds: 240    # автоподразбивка длинных записей
+
+ui:
+  minimal: false
+
+layout:
+  auto_switch_layout: true
+
+history:
+  limit: 100
