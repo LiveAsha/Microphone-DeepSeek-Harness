@@ -1,0 +1,38 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- Локальная конфигурация (генерируется при первом запуске) ---
+config.yaml
+
+# --- Настройка выбранного движка (локальное состояние машины) ---
+engine.txt
+
+# --- Большие модели распознавания (не храним в git, гигабайты) ---
+models/
+*.safetensors
+*.bin
+*.gguf
+
+# --- Логи ---
+*.log
+*.err
+*.out
+
+# --- Временное ---
+tmp_wav/
+tmp/
+*.tmp
+
+# --- Windows ---
+Thumbs.db
+Desktop.ini
+
+# --- Файлы состояний / секреты ---
+*.lock
+zt-token.txt
+asha_key
+asha_key.pub
